@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/main.css">
+    <style type="text/tailwindcss"></style>
+    <title>Doshboard</title>
+</head>
+<body>
+    
+    <div class="doshboard flex bg-[#F2EAE1]  relative">
+
+        <div class=" dashboard-right ">
+            <h1 class="font-bold text-[28px] border-l-6 border-[#FEAF00] mt-[20px] ml-[25px] mb-[50px] pl-[7px]">Admin Students</h1>
+         <div class="adminList">
+         
+         </div>
+         <button class="font-medium text-[20px]  flex gap-[25px] absolute bottom-[35px] left-[120px] cursor-pointer">Logout<img src="./images/log_out.svg" alt=""></button>
+        </div>
+
+
+        <div class="dashboard-left pt-[20px] ">
+
+           <div class="flex items-center gap-[750px] pl-[20px]">
+            <button><img src="./images/caret-circle-down.svg" alt="" width="25" height="18"></button>
+            <div class="flex items-center gap-[15px]">
+                <input class="bg-white py-[10px] pl-[15px] pr-[50px] rounded-xl text-[#C4C4C4]" type="text" placeholder="Search...">
+                <img src="./images/bell.svg" alt="Bell">
+            </div>
+           </div>
+
+           <div class="bg-[#F8F8F8] mt-[10px] h-[91vh]">
+
+            <div class="p-[12px]"> 
+             <div class="border-[#E5E5E5] border-b-[1px] flex items-center gap-[630px] pb-[10px]">
+                 <h3 class="font-bold text-[22px] pl-[20px]">Teachers List</h3>
+                 <div class="flex gap-[30px]">
+                     <button><img src="./images/sort.svg" alt="Sort"></button>
+                     <button class="font-medium text-[16px] text-white bg-[#FEAF00] py-[15px] px-[35px] rounded-md">ADD NEW STUDENT</button>
+                 </div>
+             </div>
+            </div> 
+
+            <div class="px-[20px]">
+                <table class="w-full border-separate border-space-y-4">
+                    <thead >
+                        <tr class="flex pl-[130px]  font-semibold text-[15px] py-[25px] text-[#ACACAC]">
+                            <th class="pl-[23px]">Name</th>
+                            <th class="pl-[70px]">Email</th>
+                            <th class="pl-[160px]">Phone</th>
+                            <th class="pl-[100px]">Enroll Number</th>
+                            <th class="pl-[80px]">Date   admission</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="flex flex-col gap-[10px]" >
+                            <td class="students-list">
+                                
+                            </td>
+                         
+
+                        </tr>
+    
+                    </tbody>
+                </table>
+            </div>
+
+           </div>
+
+        </div>
+
+    </div>
+
+
+
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+     <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+     <script src="./js/dashboard.js"></script>
+</body>
+</html>

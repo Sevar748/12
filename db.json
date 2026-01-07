@@ -1,0 +1,34 @@
+{
+    "users":[
+        {
+            "id":"1",
+            "login":"sevara",
+            "password":"2005",
+            "adminName":"Sevara",
+            "adminSurename":"Xoldibekova"
+        }
+    ],
+    "teachers":[
+        {
+            "name":"doni",
+            "email":"karthi@gmmail.com",
+            "phone":"7305477760",
+            "enroll":"1234567305477760",
+            "date":"08-Dec, 2021"  
+        },
+        {
+            "name":"doni",
+            "email":"karthi@gmmail.com",
+            "phone":"7305477760",
+            "enroll":"1234567305477760",
+            "date":"08-Dec, 2021"  
+        },
+             {
+            "name":"doni",
+            "email":"karthi@gmmail.com",
+            "phone":"7305477760",
+            "enroll":"1234567305477760",
+            "date":"08-Dec, 2021"  
+        }
+    ]
+}

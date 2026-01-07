@@ -1,0 +1,12 @@
+
+
+.doshboard{
+  width: 100%;
+  height: 100vh;
+}
+.dashboard-right{
+  width: 20%;
+}
+.dashboard-left{
+  width: 80%;
+}
